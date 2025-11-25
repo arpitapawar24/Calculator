@@ -1,0 +1,45 @@
+h1{
+    font-size: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mx-auto{
+    margin: auto;
+}
+
+.button{
+    /* display: flex; */
+    width: 66px;
+    height: 75px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin:  3px;
+    border: 2px solid black;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-col{
+    flex-direction: column;
+}
+
+.row{
+    margin: 8 0px;
+}
+
+.row input{
+    font-size: 23px;
+    margin: 12px;
+    padding: 6px 9px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
